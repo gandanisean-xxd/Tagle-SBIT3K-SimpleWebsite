@@ -1,0 +1,217 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{ED5C91B7-AA13-4DE2-B33E-1D8AF9574436}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Tagle_SBIT3K_SimpleWebsite</RootNamespace>
+    <AssemblyName>Tagle-SBIT3K-SimpleWebsite</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="images\372215533_762900738981318_7334685920481312870_n-removebg-preview.png" />
+    <Content Include="images\OLD_tagle_-_Tagle__Sean_Andrei-removebg-preview.png" />
+    <Content Include="images\seanandrei-removebg-preview.png" />
+    <Content Include="images\seanandreidin-removebg-preview.png" />
+    <Content Include="images\seantagle-removebg-preview.png" />
+    <Content Include="images\Website header art retro pastel color design.jpeg" />
+    <Content Include="Web.config" />
+    <Content Include="Webpages\232319TagleAbout.aspx" />
+    <Content Include="Webpages\232319TagleBlog.aspx" />
+    <Content Include="Webpages\232319TagleLikes.aspx" />
+    <Content Include="Webpages\232319TagleServices.aspx" />
+    <Content Include="Webpages\232319TagleSkills.aspx" />
+    <Content Include="Webpages\232319TagleContact.aspx" />
+    <Content Include="Webpages\232319TagleGallery.aspx" />
+    <Content Include="Webpages\232319TagleHome.aspx" />
+    <Content Include="Webpages\232319TagleOrganization.aspx" />
+    <Content Include="Webpages\232319TagleJourney.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Master\232319TagleMasterPage.Master.cs">
+      <DependentUpon>232319TagleMasterPage.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\232319TagleMasterPage.Master.designer.cs">
+      <DependentUpon>232319TagleMasterPage.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Webpages\232319TagleAbout.aspx.cs">
+      <DependentUpon>232319TagleAbout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleAbout.aspx.designer.cs">
+      <DependentUpon>232319TagleAbout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleBlog.aspx.cs">
+      <DependentUpon>232319TagleBlog.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleBlog.aspx.designer.cs">
+      <DependentUpon>232319TagleBlog.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleLikes.aspx.cs">
+      <DependentUpon>232319TagleLikes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleLikes.aspx.designer.cs">
+      <DependentUpon>232319TagleLikes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleServices.aspx.cs">
+      <DependentUpon>232319TagleServices.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleServices.aspx.designer.cs">
+      <DependentUpon>232319TagleServices.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleSkills.aspx.cs">
+      <DependentUpon>232319TagleSkills.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleSkills.aspx.designer.cs">
+      <DependentUpon>232319TagleSkills.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleContact.aspx.cs">
+      <DependentUpon>232319TagleContact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleContact.aspx.designer.cs">
+      <DependentUpon>232319TagleContact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleGallery.aspx.cs">
+      <DependentUpon>232319TagleGallery.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleGallery.aspx.designer.cs">
+      <DependentUpon>232319TagleGallery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleHome.aspx.cs">
+      <DependentUpon>232319TagleHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleHome.aspx.designer.cs">
+      <DependentUpon>232319TagleHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleOrganization.aspx.cs">
+      <DependentUpon>232319TagleOrganization.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleOrganization.aspx.designer.cs">
+      <DependentUpon>232319TagleOrganization.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Webpages\232319TagleJourney.aspx.cs">
+      <DependentUpon>232319TagleJourney.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Webpages\232319TagleJourney.aspx.designer.cs">
+      <DependentUpon>232319TagleJourney.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Master\232319TagleMasterPage.Master" />
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>49176</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:49176/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
